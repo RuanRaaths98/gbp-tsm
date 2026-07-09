@@ -10,8 +10,8 @@
       --muted: #5f6674;
       --line: #e6e9ee;
       --soft: #f7faf8;
-      --green: #079c36;
-      --green-dark: #067a2c;
+      --green: #f97316;
+      --green-dark: #c2410c;
       --red: #f0372d;
       --yellow: #f7c84b;
       --shadow: 0 16px 45px rgba(18, 24, 38, .10);
@@ -73,6 +73,16 @@
       padding-bottom: 28px;
     }
 
+    .site-logo {
+      display: inline-block;
+      margin-bottom: 22px;
+    }
+
+    .site-logo img {
+      width: 142px;
+      height: auto;
+    }
+
     h1 {
       font-size: clamp(42px, 5.2vw, 72px);
       max-width: 560px;
@@ -97,8 +107,8 @@
       padding: 0 28px;
       border-radius: 7px;
       border: 1px solid var(--green);
-      background: linear-gradient(180deg, #11b948, #079c36);
-      box-shadow: 0 12px 24px rgba(7, 156, 54, .18);
+      background: linear-gradient(180deg, #fb923c, #f97316);
+      box-shadow: 0 12px 24px rgba(249, 115, 22, .20);
       color: #fff;
       font-size: 16px;
       font-weight: 900;
@@ -693,7 +703,7 @@
     }
 
     .field input:focus {
-      outline: 2px solid rgba(7, 156, 54, .22);
+      outline: 2px solid rgba(249, 115, 22, .24);
       border-color: var(--green);
     }
 
@@ -818,6 +828,7 @@
     <main>
       <section class="section hero">
         <div>
+          <a class="site-logo" href="#" aria-label="TSM home"><img src="assets/tsm-logo.png" alt="TSM"></a>
           <h1>Get Your Business Into the Google Top 3 in 90 Days <span class="green-text">Or You Do Not Pay For Month 4.</span></h1>
           <p class="hero-copy">We get your business into the Google Map Pack for your main local search term within 90 days, or month 4 is free. Backed by live ranking heatmaps and weekly reporting.</p>
           <a class="button js-open-modal" href="#lead-form">Claim My Spot for R997</a>
